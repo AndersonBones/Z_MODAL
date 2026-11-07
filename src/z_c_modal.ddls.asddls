@@ -12,14 +12,23 @@ define root view entity Z_C_MODAL as projection on Z_I_MODAL
 
     key ModalId,
     
-    @Search: {
-        defaultSearchElement: true
-    }
-    ModalCod,
     
     @Search: {
         defaultSearchElement: true
     }
+    @Consumption.valueHelpDefinition: [
+        { 
+            entity:{name: 'Z_COD_MODAL', element: 'CodModal'},
+            additionalBinding: [{
+                element:      'TextModal',
+                localElement: 'ModalTxr',
+                usage:        #RESULT
+            }]     
+        }
+    ]
+    ModalCod,
+    
+    
     ModalTxr,
     
     @Search: {

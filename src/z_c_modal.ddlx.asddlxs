@@ -14,7 +14,7 @@
     }
 }
 
-annotate entity Z_C_MODAL
+annotate view Z_C_MODAL
     with 
 {
 
@@ -34,7 +34,7 @@ annotate entity Z_C_MODAL
     
     
  
-    // Flight Travel Number
+    // Modal cod
     @UI.lineItem: [{
         position: 10,
         label:    'Código do Modal'
@@ -50,7 +50,7 @@ annotate entity Z_C_MODAL
     ModalCod;
     
     
-      // Customer Number
+      // Modal Descripton
     @UI.lineItem: [{
         position: 20,
         label:    'Descrição do Modal'
@@ -65,7 +65,7 @@ annotate entity Z_C_MODAL
     ModalTxr;
     
     
-    // Travel Description
+    // Modal Placa
     @UI.lineItem: [{
         position: 30,
         label:    'Placa do Modal'
@@ -77,7 +77,7 @@ annotate entity Z_C_MODAL
     Placa;
 
 
-    // Travel Start Date
+    // Modal start date
     @UI.lineItem: [{
         position: 40,
         label:    'Data Inicio'
@@ -89,7 +89,7 @@ annotate entity Z_C_MODAL
     Stdat;
 
 
-    // Travel End Date
+    // Modal End Date
     @UI.lineItem: [{
         position: 50,
         label:    'Data Final'
@@ -101,7 +101,7 @@ annotate entity Z_C_MODAL
     Enddat;
     
     
-    // Travel End Date
+    // Modal Status
     @UI.lineItem: [{
         position: 50,
         label:    'Status'

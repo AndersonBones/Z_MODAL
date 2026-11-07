@@ -10,9 +10,10 @@
 define view Z_COD_MODAL as select from ztab_modal
 {   
 
-    @Consumption.filter.hidden: true
+    
     key value as CodModal,
    
     text as TextModal
     
 }
+    
