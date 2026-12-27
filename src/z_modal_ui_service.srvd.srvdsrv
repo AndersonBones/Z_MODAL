@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition'
+define service Z_MODAL_UI_SERVICE {
+  expose Z_C_PLACA as PlacaService;
+}

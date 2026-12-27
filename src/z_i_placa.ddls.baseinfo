@@ -1,7 +1,7 @@
 {
   "BASEINFO": {
     "FROM": [
-      "Z_I_MODAL"
+      "ZTB_PLACA"
     ]
   }
 }

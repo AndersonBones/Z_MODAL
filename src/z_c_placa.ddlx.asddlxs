@@ -1,0 +1,119 @@
+@Metadata.layer: #CORE
+
+
+@UI.headerInfo: {
+    typeName:       'Gestão de Placa',
+    typeNamePlural: 'Gestão de Placas',
+    title: {
+        type:  #STANDARD,
+        value: 'Placa'
+    },
+
+    description:{
+        value: 'PlacaTxt'
+    }
+}
+
+annotate entity Z_C_PLACA
+    with 
+{
+    // Seção da Object Page
+  @UI.facet: [{
+      id:       'Modal',
+      purpose:  #STANDARD,
+      type:     #IDENTIFICATION_REFERENCE,
+      label:    'Modal',
+      position: 10
+  }]
+
+
+  @UI.hidden: true
+  ModalId;
+
+
+
+
+  // Modal cod
+  @UI.lineItem: [{
+      position: 10,
+      label:    'Código do Modal'
+  }]
+
+  @UI.identification: [{
+      position: 10,
+      label:    'Código do Modal'
+  }]
+  @EndUserText: {
+      label: 'Código do Modal'
+  }
+  ModalType;
+
+
+  // Modal Descripton
+  @UI.lineItem: [{
+      position: 20,
+      label:    'Descrição do Modal'
+  }]
+  @UI.selectionField: [{
+      position: 20
+  }]
+  @UI.identification: [{
+      position: 20,
+      label:    'Descrição do Modal'
+  }]
+  PlacaTxt;
+
+
+  // Modal Placa
+  @UI.lineItem: [{
+      position: 30,
+      label:    'Placa do Modal'
+  }]
+  @UI.identification: [{
+      position: 30,
+      label:    'Placa do Modal'
+  }]
+  Placa;
+
+
+  // Modal start date
+  @UI.lineItem: [{
+      position: 40,
+      label:    'Data Inicio'
+  }]
+  @UI.identification: [{
+      position: 40,
+      label:    'Data Inicio'
+  }]
+  Stdat;
+
+
+  // Modal End Date
+  @UI.lineItem: [{
+      position: 50,
+      label:    'Data Final'
+  }]
+  @UI.identification: [{
+      position: 50,
+      label:    'Data Final'
+  }]
+  Enddat;
+
+
+  // Modal Status
+  @UI.lineItem: [{
+      position: 50,
+      label:    'Status'
+  },
+  { type: #FOR_ACTION, dataAction: 'set_to_blocked',
+  label: 'Bloquear Modal'}
+
+  ]
+  @UI.identification: [{
+      position: 50,
+      label:    'Status'
+  }]
+  Status;
+
+    
+}

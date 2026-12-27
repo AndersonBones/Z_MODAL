@@ -1,0 +1,15 @@
+projection;
+
+
+define behavior for Z_C_PLACA //alias <alias_name>
+
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action set_to_blocked;
+  use action issue_message;
+  use action condense_text;
+}

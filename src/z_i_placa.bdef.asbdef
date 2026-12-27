@@ -1,0 +1,28 @@
+managed implementation in class zbp_i_placa unique;
+
+define behavior for Z_I_PLACA alias i_placa
+persistent table ZTB_PLACA
+lock master
+//authorization master ( instance )
+etag master ChangedAt
+{
+  create;
+  update;
+  delete;
+
+
+  action set_to_blocked;
+
+
+  //
+  mapping for ZTB_PLACA corresponding{  // mapeamento da correspondecia entre o modelo logico do BO e estrutura fisica de persistencia
+    ModalType = modal_type;
+    ModalId = modal_id;
+    PlacaTxt = placa_txt;
+    Placa = placa;
+
+    ChangedAt = changed_at;
+
+
+  }
+}

@@ -4,26 +4,26 @@
   <asx:values>
    <SRVB>
     <METADATA>
-     <NAME>ZMODAL_UI_02</NAME>
+     <NAME>ZPLACA_UI_04</NAME>
      <TYPE>SRVB/SVB</TYPE>
-     <DESCRIPTION>ZMODAL_UI_V02 Service Binding</DESCRIPTION>
+     <DESCRIPTION>ZPLACA_UI_V04 Service Binding</DESCRIPTION>
     </METADATA>
     <CONTENT>
      <BIND_TYPE_IMPL>
-      <NAME>ZMODAL_UI_02</NAME>
+      <NAME>ZPLACA_UI_04</NAME>
      </BIND_TYPE_IMPL>
      <BIND_TYPE>ODATA</BIND_TYPE>
-     <BIND_TYPE_VERSION>V2</BIND_TYPE_VERSION>
+     <BIND_TYPE_VERSION>V4</BIND_TYPE_VERSION>
      <SERVICES>
       <item>
-       <SERVICE_NAME>ZMODAL_UI_02</SERVICE_NAME>
+       <SERVICE_NAME>Z_MODAL_UI_SERVICE</SERVICE_NAME>
        <SERVICE_CONTENT>
         <item>
          <SERVICE_VERSION>0001</SERVICE_VERSION>
          <SRVD_REF>
-          <URI>/sap/bc/adt/ddic/srvd/sources/z_modal_ui</URI>
+          <URI>/sap/bc/adt/ddic/srvd/sources/z_modal_ui_service</URI>
           <TYPE>SRVD/SRV</TYPE>
-          <NAME>Z_MODAL_UI</NAME>
+          <NAME>Z_MODAL_UI_SERVICE</NAME>
          </SRVD_REF>
         </item>
        </SERVICE_CONTENT>

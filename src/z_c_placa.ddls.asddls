@@ -1,15 +1,11 @@
 @AccessControl.authorizationCheck: #NOT_REQUIRED
-@EndUserText.label: 'CDS For Consumption'
+@EndUserText.label: 'CDS Root for Consumption'
 @Metadata.ignorePropagatedAnnotations: false
-
-
 @Metadata: {
     allowExtensions: true
 }
-
-define root view entity Z_C_MODAL as projection on Z_I_MODAL
+define root view entity Z_C_PLACA as projection on Z_I_PLACA
 {
-
     key ModalId,
     
     
@@ -21,15 +17,17 @@ define root view entity Z_C_MODAL as projection on Z_I_MODAL
             entity:{name: 'Z_COD_MODAL', element: 'CodModal'},
             additionalBinding: [{
                 element:      'TextModal',
-                localElement: 'ModalTxr',
+                localElement: 'PlacaTxt',
                 usage:        #RESULT
             }]     
         }
     ]
-    ModalCod,
+    ModalType,
     
     
-    ModalTxr,
+    ChangedAt,
+        
+    PlacaTxt,
     
     @Search: {
         defaultSearchElement: true
@@ -45,7 +43,4 @@ define root view entity Z_C_MODAL as projection on Z_I_MODAL
     Stdat,
     
     Enddat
-    
-        
-    
 }

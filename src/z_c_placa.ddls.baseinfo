@@ -1,7 +1,7 @@
 {
   "BASEINFO": {
     "FROM": [
-      "ZTAB_PLACAS"
+      "Z_I_PLACA"
     ]
   }
 }
